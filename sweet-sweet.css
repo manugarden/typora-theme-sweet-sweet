@@ -4,7 +4,7 @@
  * A dark theme for simplicity
  * Author: manu
  * License: Apache-2.0
- * Designed and tested on macOS. Not tested, but should work for Windows/Linux. This theme does not include styles for Windows “unibody” style.
+ * Designed and tested on macOS. Not tested, but should work for Windows/Linux. This theme does not include styles for Windows "unibody" style.
  * ----------------------------------------------------------------
 */
 
@@ -13,58 +13,58 @@
    =================================================================== */
 
 @font-face {
-  font-family: “Satoshi”;
-  src: url(“sweet-sweet/Satoshi-Regular.woff2”) format(“woff2”);
+  font-family: "Satoshi";
+  src: url("sweet-sweet/Satoshi-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
-  font-family: “Satoshi”;
-  src: url(“sweet-sweet/Satoshi-Italic.woff2”) format(“woff2”);
+  font-family: "Satoshi";
+  src: url("sweet-sweet/Satoshi-Italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
 }
 @font-face {
-  font-family: “Satoshi”;
-  src: url(“sweet-sweet/Satoshi-Medium.woff2”) format(“woff2”);
+  font-family: "Satoshi";
+  src: url("sweet-sweet/Satoshi-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
 }
 @font-face {
-  font-family: “Satoshi”;
-  src: url(“sweet-sweet/Satoshi-MediumItalic.woff2”) format(“woff2”);
+  font-family: "Satoshi";
+  src: url("sweet-sweet/Satoshi-MediumItalic.woff2") format("woff2");
   font-weight: 500;
   font-style: italic;
 }
 @font-face {
-  font-family: “Satoshi”;
-  src: url(“sweet-sweet/Satoshi-Bold.woff2”) format(“woff2”);
+  font-family: "Satoshi";
+  src: url("sweet-sweet/Satoshi-Bold.woff2") format("woff2");
   font-weight: 600 700;
   font-style: normal;
 }
 @font-face {
-  font-family: “Satoshi”;
-  src: url(“sweet-sweet/Satoshi-BoldItalic.woff2”) format(“woff2”);
+  font-family: "Satoshi";
+  src: url("sweet-sweet/Satoshi-BoldItalic.woff2") format("woff2");
   font-weight: 600 700;
   font-style: italic;
 }
 
 @font-face {
-  font-family: “Young Serif”;
-  src: url(“sweet-sweet/YoungSerif-Regular.woff2”) format(“woff2”);
+  font-family: "Young Serif";
+  src: url("sweet-sweet/YoungSerif-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
-  font-family: “Young Serif”;
-  src: url(“sweet-sweet/YoungSerif-Bold.woff2”) format(“woff2”);
+  font-family: "Young Serif";
+  src: url("sweet-sweet/YoungSerif-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
 }
 
 @font-face {
-  font-family: “mayo”;
-  src: url(“sweet-sweet/MAYO____.woff2”) format(“woff2”);
+  font-family: "mayo";
+  src: url("sweet-sweet/MAYO____.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
 }
@@ -423,6 +423,25 @@ html body #write .md-htmlblock-container:hover .md-rawblock-tooltip.md-rawblock-
 }
 
 
+
+/* ==================== YAML front matter ==================== */
+
+/* Quiet "document metadata" treatment: no panel, no border box,
+   dimmed monospace text, hairline separator above the body. */
+#write pre.md-meta-block,
+pre.md-meta-block {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  font-family: var(--font-code);
+  font-size: 0.76em;
+  line-height: 1.6;
+  color: var(--buah-gray-2);
+  border-bottom: 1px solid var(--buah-bg-3);
+}
 
 /* Code fences */
 #write pre.md-fences {
